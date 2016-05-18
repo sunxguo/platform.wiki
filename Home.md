@@ -184,6 +184,15 @@
        {
          "result": 0
        }
+## 如果需要上传图片  
+      Http协议地址：http://platform.fengdukeji.com/api/uploadimg  
+      传入参数：image  
+      返回数据：格式：JSON  
+      示例：
+{
+    "code": true,
+    "message": "/uploads/image/20160518/20160518172727_18681.jpg"
+}
 ## 8.检查新版本
       Http协议地址：http://platform.fengdukeji.com/api/update
       方法：GET
